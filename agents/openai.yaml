@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fullstack Mentor"
+  short_description: "边写边讲：用大白话和比喻解释每一行代码的设计意图，覆盖前端、后端、数据库、DevOps 全栈"
+  default_prompt: "教我写代码，每写完一段就用人话解释为什么这么写"
